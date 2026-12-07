@@ -1,4 +1,4 @@
-name: Build diagnostic APK
+name: Build HU-DSp Preview APK
 on:
   push:
     branches: [ main, master ]
@@ -22,7 +22,7 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: DargoSystemCollector-debug-apk
+          name: HU-DSp-v0.1.0-preview
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
