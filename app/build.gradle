@@ -3,11 +3,11 @@ android {
     namespace 'ru.dargosplit.collector'
     compileSdk 35
     defaultConfig {
-        applicationId 'ru.dargosplit.collector'
+        applicationId 'ru.dargosplit.hudsp'
         minSdk 26
         targetSdk 28
-        versionCode 1
-        versionName '1.0'
+        versionCode 2
+        versionName '0.1.0-preview'
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
