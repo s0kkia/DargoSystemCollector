@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application android:allowBackup="false" android:label="Dargo System Collector"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
+    <application android:allowBackup="false" android:label="HU-DSp Preview"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:usesCleartextTraffic="false">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
